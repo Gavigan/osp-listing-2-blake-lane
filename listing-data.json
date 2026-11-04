@@ -21,18 +21,33 @@
     "previousAskingPrice": 1350000
   },
   "construction": {
-    "statusUpdated": "2026-09-26",
-    "currentPhase": "Drywall in progress",
+    "statusUpdated": "2026-11-04",
+    "currentPhase": "Painting and finishes underway",
     "completedMilestones": [
       "Site and foundation",
       "Framing passed",
-      "MPE rough-in passed"
+      "MPE rough-in passed",
+      "Underground power connected",
+      "Permanent-power inspection passed"
     ],
     "nextMilestones": [
-      "Drywall finishing (proposed next)",
-      "Interior finishes and final delivery (timing to be confirmed)"
+      "Buyer fireplace trim selections",
+      "Garage-door order and delivery confirmation",
+      "Landscape-plan revision and coordination",
+      "Finish installation; dates to confirm"
     ],
-    "statusSource": "Owner confirmation"
+    "statusSource": "Owner confirmation",
+    "materialsOnSite": [
+      "Cabinets",
+      "Flooring"
+    ],
+    "ordered": [
+      "Shutters"
+    ],
+    "workUnderway": [
+      "Painting",
+      "Plumbing tie-ins on November 4, 2026"
+    ]
   },
   "contacts": [
     {
@@ -78,6 +93,6 @@
       "assets/family-sitting-room-olive.jpeg"
     ]
   },
-  "statusUpdated": "2026-09-26",
+  "statusUpdated": "2026-11-04",
   "statusSource": "Owner confirmation"
 }

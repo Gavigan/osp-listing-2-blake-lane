@@ -112,11 +112,11 @@ const conciergeTopics = [
   },
   {
     keywords: ["price", "cost", "available", "availability", "listing", "zillow", "offer"],
-    answer: "2 Blake Lane is under contract, confirmed by the owner September 26, 2026. The previous asking price was $1,350,000, not a reported contract price. Contact Stacey or Billy for project information or other HG Group opportunities."
+    answer: "2 Blake Lane is under contract, confirmed by the owner November 4, 2026. The previous asking price was $1,350,000, not a reported contract price. Contact Stacey or Billy for project information or other HG Group opportunities."
   },
   {
     keywords: ["construction", "completion", "complete", "finish", "timeline", "when", "rough", "change", "personalize", "instagram", "facebook", "progress", "update"],
-    answer: "Owner update, September 26, 2026: drywall is in progress. Contact the project team for the current completion schedule and any proposed changes. Follow @bullpointsc on Instagram or Facebook for current jobsite photos and videos."
+    answer: "Owner update, November 4, 2026: painting is underway; flooring and cabinets are on site; shutters are ordered; underground power is connected and permanent-power inspection passed. Plumbing tie-ins are underway today. Fireplace trim options, garage doors and landscaping are being coordinated. Contact the project team for the current completion schedule and any proposed changes. Follow @bullpointsc on Instagram or Facebook for current jobsite photos and videos."
   },
   {
     keywords: ["hg group", "old south", "osp", "builder", "broker", "other", "team", "company"],
