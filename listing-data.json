@@ -21,8 +21,8 @@
     "previousAskingPrice": 1350000
   },
   "construction": {
-    "statusUpdated": "2026-11-04",
-    "currentPhase": "Painting and finishes underway",
+    "statusUpdated": "2026-12-23",
+    "currentPhase": "Interior finishes underway",
     "completedMilestones": [
       "Site and foundation",
       "Framing passed",
@@ -31,10 +31,9 @@
       "Permanent-power inspection passed"
     ],
     "nextMilestones": [
-      "Buyer fireplace trim selections",
-      "Garage-door order and delivery confirmation",
-      "Landscape-plan revision and coordination",
-      "Finish installation; dates to confirm"
+      "Garage-door installation date to confirm",
+      "Landscaping and remaining finish coordination",
+      "Final inspections and completion timing to confirm"
     ],
     "statusSource": "Owner confirmation",
     "materialsOnSite": [
@@ -45,8 +44,9 @@
       "Shutters"
     ],
     "workUnderway": [
-      "Painting",
-      "Plumbing tie-ins on November 4, 2026"
+      "Flooring",
+      "Cabinetry",
+      "Interior painting"
     ]
   },
   "contacts": [
@@ -83,7 +83,7 @@
     "designCollection": "assets/design-vision-board-2026-07-24.jpeg",
     "appliancePlumbingCollection": "assets/appliance-plumbing-collection.jpeg"
   },
-  "buyerInquiryMessage": "Hello, I am interested in 2 Blake Lane at Bull Point and would like more information or a private presentation.",
+  "buyerInquiryMessage": "Hello, I would like project information about pending 2 Blake Lane or other available HG Group homes.",
   "controllingDocumentsNotice": "The executed purchase agreement, approved plans, final specifications and signed change orders control.",
   "assetPolicy": {
     "status": "locked",
@@ -93,6 +93,6 @@
       "assets/family-sitting-room-olive.jpeg"
     ]
   },
-  "statusUpdated": "2026-11-04",
+  "statusUpdated": "2026-12-23",
   "statusSource": "Owner confirmation"
 }
