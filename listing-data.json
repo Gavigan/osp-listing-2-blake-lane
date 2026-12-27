@@ -69,7 +69,12 @@
     "legalNotices": "https://osprealestate.com/legal-notices-disclosures",
     "brochure": "downloads/2-blake-lane-luxury-buyer-brochure.pdf",
     "instagram": "https://www.instagram.com/bullpointsc/",
-    "facebook": "https://www.facebook.com/bullpointsc/"
+    "facebook": "https://www.facebook.com/bullpointsc/",
+    "corporate": "https://hggroupus.com/",
+    "corporateBullPoint": "https://hggroupus.com/projects/bull-point/",
+    "builder": "https://osprealestate.com/osp-construction",
+    "currentHomes": "https://bullpoint.com/real-estate/",
+    "customHomes": "https://bullpoint.com/real-estate/custom-homes/"
   },
   "approvedAssets": {
     "heroExterior": "assets/front-rendering.jpeg",
